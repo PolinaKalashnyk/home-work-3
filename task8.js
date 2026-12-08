@@ -1,4 +1,10 @@
-/**
-Задані два цілих числа a і b (a < b). 
-Знайти суму усіх цілих чисел від a до b включно.
- */
+let a = Number(prompt("Введіть число a"));
+let b = Number(prompt("Введіть число b"));
+
+let sum = 0;
+
+for (let i = a; i <= b; i++) {
+    sum = sum + i;
+}
+
+console.log(sum);
