@@ -1,4 +1,4 @@
-let a = Number(prompt("Введіть ціле число"));
+let a = -7;
 
 if (a == 0) {
     console.log("нульове число");
