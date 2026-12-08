@@ -1,4 +1,4 @@
-let a = Number(prompt("Введіть ціле число"));
+let a = 5;
 
 if (a > 0) {
     a = a + 1;
