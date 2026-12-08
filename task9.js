@@ -1,5 +1,4 @@
-let n = Number(prompt("Введіть число n"));
-
+let n = 5;
 let f = 1;
 
 for (let i = 1; i <= n; i++) {
