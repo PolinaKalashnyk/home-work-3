@@ -1,4 +1,4 @@
-let k = Number(prompt("Введіть оцінку"));
+let k = 4;
 
 if (k == 1) {
     console.log("погано");
