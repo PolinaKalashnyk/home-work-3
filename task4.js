@@ -1,7 +1,7 @@
-let a = Number(prompt("Введіть перше число"));
-let b = Number(prompt("Введіть друге число"));
-let c = Number(prompt("Введіть третє число"));
-let d = Number(prompt("Введіть четверте число"));
+let a = 5;
+let b = 5;
+let c = 8;
+let d = 5;
 
 if (a == b && a == c) {
     console.log(4);
